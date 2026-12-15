@@ -1,0 +1,9 @@
+[skill]
+mmod = "mmod-core"
+source = "plugin:mock-master"
+
+[skill.help]
+phase = "validate"
+when = "Generating post-interview scorecards, HTML reports, and personalized improvement plans"
+not_when = "Starting or running active interview questions (mock, mock-coach)"
+writes = "_mock/memory/ and _mock-output/"

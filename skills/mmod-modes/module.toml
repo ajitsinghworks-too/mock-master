@@ -1,0 +1,10 @@
+[mmod]
+code = "modes"
+version = "1.0.0"
+update_source = "plugin:mock-master"
+skills = [
+  "mock-panel",
+  "mock-rapid",
+  "mock-behavioral",
+]
+required_skills = ["mock"]

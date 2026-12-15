@@ -1,0 +1,29 @@
+[mmod]
+code = "core"
+version = "1.0.0"
+update_source = "plugin:mock-master"
+skills = [
+  "mock",
+  "mock-coach",
+  "mock-debrief",
+  "mock-resume",
+  "mock-customize",
+]
+required_skills = ["mock"]
+scripts = [
+  "scripts/config_utils.py",
+  "scripts/profile_manager.py",
+  "scripts/session_engine.py",
+  "scripts/learning_memory.py",
+  "scripts/knowledge.py",
+  "scripts/resolve_config.py",
+  "scripts/resolve_customization.py",
+  "scripts/resume_lint.py",
+  "scripts/resume_export.py",
+  "scripts/setup.py",
+]
+
+[mmod.config_defaults]
+feedback_timing = "after-probe"
+default_duration_minutes = 30
+auto_learn = true

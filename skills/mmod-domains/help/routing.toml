@@ -1,0 +1,49 @@
+[module]
+role = "Lazy-loaded real-world scenario blueprints and domain evaluation criteria across 17+ industries and custom roles."
+not_for = "Running static trivia Q&A."
+rules = [
+  "Load only the candidate's active domain pack.",
+  "If a user enters a domain outside the named packs, use `domains/any-domain-protocol` dynamically without restricting them.",
+]
+
+[[routes]]
+kind = "entry"
+when = "Digital Marketing, SEO/Ads, Growth, Sales, or Customer Support"
+recommend = "mock-coach (domain: domains/marketing-and-sales)"
+why = "ROI, attribution, pipeline, funnel drop-off, and retention scenarios."
+
+[[routes]]
+kind = "entry"
+when = "Finance, FP&A, Accounting, Audit, or Banking"
+recommend = "mock-coach (domain: domains/finance-accounting-banking)"
+why = "Working capital, GL reconciliation, cash flow vs. profit, credit/risk, and regulatory scenarios."
+
+[[routes]]
+kind = "entry"
+when = "Software Development, QA, Data Analytics, or Cybersecurity"
+recommend = "mock-coach (domain: domains/software-qa-data-cyber)"
+why = "System design, debugging, test strategy, SQL/metrics, incident response, and threat modeling."
+
+[[routes]]
+kind = "entry"
+when = "HR, People Ops, Operations, Project Management, or Business Management"
+recommend = "mock-coach (domain: domains/hr-operations-management)"
+why = "Attrition, workforce planning, SLA bottlenecks, risk mitigation, and P&L trade-offs."
+
+[[routes]]
+kind = "entry"
+when = "Business Analysis, Requirements, Process Improvement, or Stakeholder Alignment"
+recommend = "mock-coach (domain: domains/ba-and-pm)"
+why = "Elicitation, fit-gap, root-cause mapping, and conflicting stakeholder scenarios."
+
+[[routes]]
+kind = "entry"
+when = "Healthcare Operations/Clinical Systems or Engineering disciplines"
+recommend = "mock-coach (domain: domains/healthcare-and-engineering)"
+why = "Compliance, patient/safety workflows, failure analysis, and reliability trade-offs."
+
+[[routes]]
+kind = "entry"
+when = "Any other niche, emerging, or custom domain"
+recommend = "mock-coach (domain: domains/any-domain-protocol)"
+why = "Synthesizes domain stakes, failure modes, and progressive L1–L5 scenarios on the fly."

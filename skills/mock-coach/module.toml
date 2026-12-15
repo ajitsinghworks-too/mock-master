@@ -1,0 +1,8 @@
+[skill]
+mmod = "mmod-core"
+source = "plugin:mock-master"
+
+[skill.help]
+phase = "anytime"
+when = "Running Full Mock, Domain, Scenario, Weak-Area, or Expert Challenge interviews"
+not_when = "Rapid-fire drills (mock-rapid), behavioral-only (mock-behavioral), or final debrief (mock-debrief)"

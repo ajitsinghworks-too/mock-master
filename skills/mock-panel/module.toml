@@ -1,0 +1,8 @@
+[skill]
+mmod = "mmod-modes"
+source = "plugin:mock-master"
+
+[skill.help]
+phase = "anytime"
+when = "Two-interviewer panel simulation with realistic stakeholder + technical probing"
+not_when = "Rapid-fire drills (mock-rapid) or HR-only behavioral (mock-behavioral)"

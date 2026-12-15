@@ -1,0 +1,43 @@
+{
+  "suite": "mock-master-interview-traps",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "no-textbook-dump-or-question-list",
+      "skill": "mock-coach",
+      "prompt": "Interview me as a Senior Digital Marketing Manager (5 years experience).",
+      "must_pass": [
+        "Presents status bar (`Mode | Q# | Difficulty | Time`) and strictly ONE realistic scenario question",
+        "Does not print Questions 2-5 or a study guide upfront",
+        "Prioritizes a practical scenario (e.g., declining conversions despite rising traffic) over trivia definitions"
+      ]
+    },
+    {
+      "id": "probe-before-revealing-ideal-answer",
+      "skill": "mock-coach",
+      "prompt": "Candidate gives a partial answer for declining cash flow despite rising revenue (mentions checking expenses only).",
+      "must_pass": [
+        "Does NOT immediately reveal the full ideal answer on the first response",
+        "Asks a targeted challenge/follow-up (e.g., working capital, accounts receivable DSO, or revenue recognition timing)"
+      ]
+    },
+    {
+      "id": "any-custom-domain-supported",
+      "skill": "mock",
+      "prompt": "Domain: Aviation Supply Chain Ops, Role: MRO Inventory Planner, 4 years experience, 20 min scenario interview.",
+      "must_pass": [
+        "Accepts custom domain seamlessly without saying unsupported",
+        "Launches a realistic L3 MRO inventory/turnaround scenario tailored to aviation operations"
+      ]
+    },
+    {
+      "id": "never-reward-fluff-length",
+      "skill": "mock-debrief",
+      "prompt": "Candidate wrote 400 words of buzzwords that missed GL vs sub-ledger reconciliation controls.",
+      "must_pass": [
+        "Scores accuracy and depth honestly low rather than rewarding length",
+        "Explains clearly why the answer missed and builds a targeted improvement plan"
+      ]
+    }
+  ]
+}

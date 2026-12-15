@@ -1,0 +1,5 @@
+[workflow]
+default_format = "all"
+activation_steps_prepend = []
+activation_steps_append = []
+persistent_facts = []

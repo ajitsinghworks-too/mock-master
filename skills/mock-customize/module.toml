@@ -1,0 +1,9 @@
+[skill]
+mmod = "mmod-core"
+source = "plugin:mock-master"
+
+[skill.help]
+phase = "anytime"
+when = "Overriding feedback timing, default duration, or custom interviewer personas"
+not_when = "Running an interview (mock-coach)"
+writes = "_mock/custom/*.toml"

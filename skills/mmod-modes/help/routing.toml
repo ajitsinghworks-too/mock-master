@@ -1,0 +1,25 @@
+[module]
+role = "Specialized interview rooms: Two-Interviewer Panel, Timed Rapid-Fire Drills, and HR/Behavioral STAR Interviews."
+not_for = "Post-session debriefs (`mock-debrief`)."
+rules = [
+  "Obey `mmod-core/rules/interview-constitution.md` on every round.",
+  "Always update `session_engine.py` (when `_mock/` exists) so timer and trajectory stay accurate.",
+]
+
+[[routes]]
+kind = "entry"
+when = "Panel interview with two interviewers in the room"
+recommend = "mock-panel"
+why = "Combines a Functional/Hiring Lead and a Deep Technical/Strategic Challenger."
+
+[[routes]]
+kind = "entry"
+when = "Rapid-Fire timed interview with quick short questions"
+recommend = "mock-rapid"
+why = "Tests speed, instincts, and crisp explanation under time pressure."
+
+[[routes]]
+kind = "entry"
+when = "HR, Behavioral, Leadership, Conflict Resolution, or STAR interview"
+recommend = "mock-behavioral"
+why = "Evaluates communication, ownership, teamwork, and decision-making."

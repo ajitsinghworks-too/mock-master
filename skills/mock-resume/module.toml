@@ -1,0 +1,9 @@
+[skill]
+mmod = "mmod-core"
+source = "plugin:mock-master"
+
+[skill.help]
+phase = "anytime"
+when = "Building, reviewing, or honestly tailoring an ATS-safe resume (.md, .txt, .html->PDF, .docx)"
+not_when = "Running an interview round (mock-coach) or behavioral practice (mock-behavioral)"
+writes = "_mock-output/resumes/"

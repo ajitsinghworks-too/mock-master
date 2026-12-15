@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.eval-results/
+_mock/custom/*.user.toml
+_mock/memory/
+_mock-output/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,6 @@
+[mmod]
+code = "domains"
+version = "1.0.0"
+update_source = "plugin:mock-master"
+skills = []
+required_skills = ["mock"]

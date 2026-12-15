@@ -1,0 +1,8 @@
+[skill]
+mmod = "mmod-modes"
+source = "plugin:mock-master"
+
+[skill.help]
+phase = "anytime"
+when = "HR, Behavioral, Leadership, Teamwork, and Conflict Resolution interviews"
+not_when = "Technical domain coding/analytics drills (mock-coach)"

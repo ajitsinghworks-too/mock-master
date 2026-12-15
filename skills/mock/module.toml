@@ -1,0 +1,9 @@
+[skill]
+mmod = "mmod-core"
+source = "plugin:mock-master"
+
+[skill.help]
+phase = "anytime"
+when = "8-field onboarding, profile switching, mode selection, setup, and progress checks"
+not_when = "Mid-interview rapid-fire (mock-rapid) or post-session scorecard generation (mock-debrief)"
+writes = "_mock/"

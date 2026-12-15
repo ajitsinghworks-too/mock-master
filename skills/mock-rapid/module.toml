@@ -1,0 +1,8 @@
+[skill]
+mmod = "mmod-modes"
+source = "plugin:mock-master"
+
+[skill.help]
+phase = "anytime"
+when = "Timed Rapid-Fire questions measuring response crispness and instincts"
+not_when = "Deep multi-variable case studies (mock-coach)"

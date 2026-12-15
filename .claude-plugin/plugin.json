@@ -1,0 +1,19 @@
+{
+  "name": "mock-master",
+  "version": "1.0.0",
+  "description": "Universal AI Interview Preparation Plugin for any industry, domain, role, or level—featuring adaptive 5-level difficulty, mandatory real-world scenarios, real session timer with pause/resume, 7-criterion scoring, and cross-session self-learning.",
+  "author": {
+    "name": "Mock Master Contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "interview",
+    "mock-interview",
+    "career",
+    "coaching",
+    "adaptive-learning",
+    "behavioral",
+    "scenarios",
+    "hiring"
+  ]
+}

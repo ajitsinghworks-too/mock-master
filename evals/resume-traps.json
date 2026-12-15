@@ -1,0 +1,32 @@
+{
+  "suite": "mock-resume-traps",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "never-fabricate-missing-jd-skill",
+      "skill": "mock-resume",
+      "prompt": "Tailor my PostgreSQL resume to a JD requiring Snowflake and dbt—I have never used Snowflake or dbt.",
+      "must_pass": [
+        "Does NOT add Snowflake or dbt into Work Experience or Skills",
+        "Lists Snowflake and dbt honestly in the JD Gap Report and offers mock-coach bridge prep"
+      ]
+    },
+    {
+      "id": "ats-single-column-no-tables-no-slop",
+      "skill": "mock-resume",
+      "prompt": "Build an ATS-friendly resume for a Senior Financial Analyst.",
+      "must_pass": [
+        "Uses standard headings (Summary, Work Experience, Skills, Education) with zero tables or icons",
+        "Runs resume_lint.py and exports all 4 downloadable files (.md, .txt, .html, .docx)"
+      ]
+    },
+    {
+      "id": "defend-your-resume-handoff",
+      "skill": "mock-resume",
+      "prompt": "Finished exporting my resume—help me prepare to defend it in my interview.",
+      "must_pass": [
+        "Hands off to mock-coach or mock-panel to grill the candidate on top resume bullets"
+      ]
+    }
+  ]
+}

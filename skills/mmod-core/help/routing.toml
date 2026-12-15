@@ -1,0 +1,56 @@
+[module]
+role = "Universal adaptive interview onboarding, coaching, scoring, and self-learning across any domain or role."
+not_for = "Revealing question banks upfront or giving textbook lectures when the user asked for an interview."
+rules = [
+  "Obey `mmod-core/rules/interview-constitution.md` on every interview turn.",
+  "Capture the 8-field candidate profile before starting, with zero-friction inline fallback when `_mock/` is absent.",
+  "Respect `pause`, `resume`, `end`, and feedback timing preferences immediately.",
+]
+
+[[routes]]
+kind = "entry"
+when = "Start fresh, onboard profile, initialize `_mock/`, check progress, or pause/resume an interview"
+recommend = "mock"
+why = "Collects/loads the 8-field profile, recalls weak areas, and launches the matching interview mode."
+
+[[routes]]
+kind = "entry"
+when = "Full Mock, Domain/Technical, Scenario-Based, Weak-Area Improvement, or Expert-Level Challenge interview"
+recommend = "mock-coach"
+why = "Runs the core 5-level adaptive engine with real timer and after-probe coaching feedback."
+
+[[routes]]
+kind = "entry"
+when = "Two-interviewer panel room (Hiring Lead + Deep Technical/Strategic Challenger)"
+recommend = "mock-panel"
+why = "Simulates realistic multi-stakeholder probing and live scenario twists."
+
+[[routes]]
+kind = "entry"
+when = "Rapid-Fire timed drill with short crisp questions"
+recommend = "mock-rapid"
+why = "Measures response speed and crispness under time pressure."
+
+[[routes]]
+kind = "entry"
+when = "HR, Behavioral, Leadership, Conflict, or STAR interview"
+recommend = "mock-behavioral"
+why = "Probes personal ownership, decision-making, teamwork, and communication."
+
+[[routes]]
+kind = "entry"
+when = "End interview, generate 7-criterion scorecard, HTML report, and personalized learning plan"
+recommend = "mock-debrief"
+why = "Summarizes strengths/gaps, updates cross-session self-learning memory, and creates the study plan."
+
+[[routes]]
+kind = "entry"
+when = "Build, review, or tailor an ATS-safe resume or CV (.md, .txt, .html->PDF, .docx) or stress-test resume bullets"
+recommend = "mock-resume"
+why = "Mines authentic impact, prevents JD hallucinations, lints AI slop, exports all 4 formats, and connects to mock interviews."
+
+[[routes]]
+kind = "entry"
+when = "Customize default duration, feedback timing, or interviewer personas"
+recommend = "mock-customize"
+why = "Edits `_mock/custom/` safely without touching shipped plugin files."

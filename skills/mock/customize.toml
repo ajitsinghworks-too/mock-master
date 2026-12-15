@@ -1,0 +1,6 @@
+[workflow]
+feedback_timing = "after-probe"
+default_duration_minutes = 30
+activation_steps_prepend = []
+activation_steps_append = []
+persistent_facts = []
